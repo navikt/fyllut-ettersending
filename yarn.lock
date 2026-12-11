@@ -3493,10 +3493,10 @@ natural-compare@^1.4.0:
   resolved "https://registry.yarnpkg.com/natural-compare/-/natural-compare-1.4.0.tgz#4abebfeed7541f2c27acfb29bdbbd15c8d5ba4f7"
   integrity sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==
 
-next-i18next@16.4.8:
-  version "16.4.8"
-  resolved "https://registry.yarnpkg.com/next-i18next/-/next-i18next-16.4.8.tgz#ec976aa833f03fd6549db15aff0c0dddd37a2c22"
-  integrity sha512-vXD1HgEEDENuk1xSV18ugx+g8zHSdJ1E1/q7S2k83sXO+ux9QH1HVHTUUiYzm4bxPhPcXlDiaeiSLSylycUWaA==
+next-i18next@16.5.2:
+  version "16.5.2"
+  resolved "https://registry.yarnpkg.com/next-i18next/-/next-i18next-16.5.2.tgz#ffe392ca3dbaa7ddcfef140da343f35db5ce51a6"
+  integrity sha512-EP1XHfcuP7UUZvPmhVgQmeLzZlOk5F/j989YYHPlhHZNCCTrsvwWTNV2BstHGhUAz3LJ9KKtQblF8pZGQweGLg==
   dependencies:
     "@types/hoist-non-react-statics" "^3.3.7"
     hoist-non-react-statics "^3.3.2"
@@ -3858,10 +3858,10 @@ react-dom@19.3.1:
   dependencies:
     scheduler "^0.28.0"
 
-react-i18next@18.0.1:
-  version "18.0.1"
-  resolved "https://registry.yarnpkg.com/react-i18next/-/react-i18next-18.0.1.tgz#b235e41a7f8549a37cd6d2251b025fac07feba9d"
-  integrity sha512-kPWXI0E/lrPj3+/umcKNzYZVnWmEedLiamMzDIHfbs+5ANf6yzvlZsjKou8f7kaGkfMMDLIZBejV+4aSN1CyBw==
+react-i18next@18.0.3:
+  version "18.0.3"
+  resolved "https://registry.yarnpkg.com/react-i18next/-/react-i18next-18.0.3.tgz#1d85c7a09454f2163acad1bc830d14801f9c500a"
+  integrity sha512-S84rtVuaKuiRtoCOspbGEaDlFjka+KvK/A5YCOr4LQ41XF3iJOrJ5rqQTD/jJHFVUf6X1i4ZMN5PGGgpz8NN6g==
   dependencies:
     html-parse-stringify "^4.0.1"
 
